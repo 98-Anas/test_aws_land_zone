@@ -7,11 +7,12 @@ module "networking" {
 }
 
 module "compute" {
-  source      = "../../modules/compute"
-  prefix      = "poc-prod"
-  environment = "prod"
-  vpc_id      = module.networking.vpc_id
-  subnet_ids  = module.networking.public_subnet_ids
+  source          = "../../modules/compute"
+  prefix          = "poc-prod"
+  environment     = "prod"
+  vpc_id          = module.networking.vpc_id
+  subnet_ids      = module.networking.public_subnet_ids
+  ssh_cidr_blocks = var.ssh_cidr_blocks
 }
 
 module "logging" {

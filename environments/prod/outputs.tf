@@ -3,12 +3,12 @@ output "vpc_id" {
   value       = module.networking.vpc_id
 }
 
-output "instance_ips" {
-  description = "Private IPs of EC2 instances"
-  value       = module.compute.instance_private_ips
+output "instance_public_ips" {
+  description = "Public IPs of the EC2 instances"
+  value       = module.compute.instance_public_ips
 }
 
 output "flow_logs_bucket" {
-  description = "Flow logs bucket name"
+  description = "ARN of the flow logs bucket"
   value       = module.logging.s3_bucket_arn
 }
