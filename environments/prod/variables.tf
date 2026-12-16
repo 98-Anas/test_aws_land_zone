@@ -1,9 +1,11 @@
 variable "aws_region" {
-  description = "AWS region"
+  description = "AWS region for resources"
   type        = string
+  default     = "us-east-1"
 }
 
 variable "vpc_cidr" {
-  description = "VPC CIDR block"
+  description = "CIDR block for the VPC"
   type        = string
+  default     = "10.1.0.0/16"
 }
